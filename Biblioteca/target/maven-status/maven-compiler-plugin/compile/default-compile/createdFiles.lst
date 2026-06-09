@@ -1,0 +1,8 @@
+views\GerenciarLivroForm$1.class
+views\CadastroLivroForm.class
+dao\LivroDAO.class
+dao\Conexao.class
+main\Biblioteca.class
+models\Livro.class
+views\GerenciarLivroForm.class
+controllers\LivroController.class
