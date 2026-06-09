@@ -3,6 +3,8 @@
 Projeto desenvolvido em Java utilizando o padrão **MVC** e **DAO**, com integração ao banco de dados **MySQL**.
 O sistema permite cadastrar, listar e remover livros de uma base de dados.
 
+Este projeto foi desenvolvido como uma prova proposta pelo professor Alexandre.
+
 ## Sobre o Projeto
 
 O **Gerenciador de Livros** é uma aplicação simples para gerenciamento de livros, feita com foco em organização de código, separação de responsabilidades e persistência de dados em banco MySQL.
