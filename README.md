@@ -3,7 +3,7 @@
 Projeto desenvolvido em Java utilizando o padrão **MVC** e **DAO**, com integração ao banco de dados **MySQL**.
 O sistema permite cadastrar, listar e remover livros de uma base de dados.
 
-Este projeto foi desenvolvido como uma prova proposta pelo professor Alexandre.
+Este projeto foi desenvolvido como uma prova proposta pelo professor Alexandre na matéria de Desenvolvimento de Sistemas.
 
 ## Sobre o Projeto
 
